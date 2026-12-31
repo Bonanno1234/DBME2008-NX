@@ -33,7 +33,7 @@ An unofficial native port of **Dragon Ball Z Mugen Edition 2008** (WinMUGEN) to 
 <!-- Replace with actual screenshots captured directly from Nintendo Switch hardware -->
 | Main Menu | In-Game |
 | :---: | :---: |
-| ![Menu](docs/screenshots/menu.jpg) | ![Gameplay](docs/screenshots/gameplay.jpg) |
+| <img width="1280" height="720" alt="2026123116010900" src="https://github.com/user-attachments/assets/c8c6d35e-eca5-42a6-8462-2e79b64a078d" />| <img width="1280" height="720" alt="2026123116014700" src="https://github.com/user-attachments/assets/12987fa0-6833-43a4-aadc-4859431847b6" /> |
 
 ## Features
 
@@ -192,12 +192,12 @@ Bản port native không chính thức của **Dragon Ball Z Mugen Edition 2008*
 
 <!-- Thay YOUR_YOUTUBE_VIDEO_ID bằng mã video YouTube của bạn (đoạn sau v= hoặc youtu.be/). Nếu ảnh bìa HD hiện khung xám, đổi maxresdefault.jpg thành hqdefault.jpg -->
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID" target="_blank">
-    <img src="https://img.youtube.com/vi/YOUR_YOUTUBE_VIDEO_ID/maxresdefault.jpg" alt="DBME2008-NX Nintendo Switch Gameplay" width="720" />
+  <a href="https://www.youtube.com/watch?v=QFCwBefAe_o" target="_blank">
+    <img src="https://img.youtube.com/vi/QFCwBefAe_o/maxresdefault.jpg" alt="DBME2008-NX Nintendo Switch Gameplay" width="720" />
   </a>
 </p>
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID" target="_blank">
+  <a href="https://www.youtube.com/watch?v=QFCwBefAe_o" target="_blank">
     <img src="https://img.shields.io/badge/Xem%20Gameplay%20tr%C3%AAn-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Xem trên YouTube" />
   </a>
 </p>
