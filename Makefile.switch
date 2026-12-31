@@ -1,0 +1,41 @@
+DEVKITPRO ?= /opt/devkitpro
+CXX := $(DEVKITPRO)/devkitA64/bin/aarch64-none-elf-g++
+CC  := $(DEVKITPRO)/devkitA64/bin/aarch64-none-elf-gcc
+ELF2NRO  := $(DEVKITPRO)/tools/bin/elf2nro
+NACPTOOL := $(DEVKITPRO)/tools/bin/nacptool
+
+ARCH := -march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE
+CFLAGS := -O3 -fno-math-errno -fno-trapping-math -Wall -Wno-unused-label -Wno-unused-variable -Wno-unused-function -ffunction-sections -fdata-sections $(ARCH) \
+          -D__SWITCH__ -D_REENTRANT -ftls-model=local-exec \
+          -Isrc -I$(DEVKITPRO)/libnx/include -I$(DEVKITPRO)/portlibs/switch/include -I$(DEVKITPRO)/portlibs/switch/include/SDL2
+CXXFLAGS := $(CFLAGS) -std=c++17 -fno-exceptions -fno-rtti
+LDFLAGS := -specs=$(DEVKITPRO)/libnx/switch.specs -g $(ARCH) -Wl,-Map,DBME2008-NX.map \
+           -L$(DEVKITPRO)/libnx/lib -L$(DEVKITPRO)/portlibs/switch/lib
+LIBS := -lSDL2 -lEGL -lGLESv2 -lglapi -ldrm_nouveau -lz -lnx -lm -lpthread
+
+SRCS := src/main.cpp src/hle_runtime.cpp src/bgm_player.cpp src/switch_overlay.cpp \
+        src/recomp/recomp_0.cpp src/recomp/recomp_1.cpp src/recomp/recomp_2.cpp src/recomp/recomp_3.cpp \
+        src/recomp/recomp_4.cpp src/recomp/recomp_5.cpp src/recomp/recomp_6.cpp src/recomp/recomp_7.cpp \
+        src/recomp/recomp_table.cpp
+
+OBJS := $(patsubst %.cpp,obj_switch/%.o,$(notdir $(SRCS)))
+
+vpath %.cpp src src/recomp
+
+all: DBME2008-NX.nro
+
+obj_switch/%.o: %.cpp
+	@mkdir -p obj_switch
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+DBME2008-NX.elf: $(OBJS)
+	$(CXX) $(LDFLAGS) $(OBJS) $(LIBS) -o $@
+
+DBME2008-NX.nacp:
+	$(NACPTOOL) --create "Dragon Ball Z Mugen Edition 2008" "Port By Bonano" "1.4.6" $@
+
+DBME2008-NX.nro: DBME2008-NX.elf DBME2008-NX.nacp
+	$(ELF2NRO) DBME2008-NX.elf $@ --icon=icon.jpg --nacp=DBME2008-NX.nacp --romfsdir=romfs
+
+clean:
+	rm -rf obj_switch DBME2008-NX.elf DBME2008-NX.nacp DBME2008-NX.nro DBME2008-NX.map
