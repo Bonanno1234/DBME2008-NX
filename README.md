@@ -115,15 +115,14 @@ When **Easy Skill** is enabled in Overlay Tab `3. SETTINGS`, both P1 and P2 can 
 
 ## How to Select Hidden Characters
 
-If you are playing with the **Enhanced 96-Character Roster** (`11×11` select grid with 8 visible rows + **3 hidden rows**):
+The original **Dragon Ball Z Mugen Edition 2008** uses a `9×11` character select grid with **8 visible rows** and **1 hidden row (Row 9)** located just below the bottom edge of the screen, containing **2 secret characters**:
 
-1. On the **Character Select** screen, move your cursor down to the **bottom visible row (Row 8)**.
-2. **Keep pressing Down (`↓`)** — the cursor will scroll below the visible frame into **Hidden Rows 9, 10, and 11**!
-3. **Quick Shortcut:** Because grid wrapping is enabled, you can also press **Up (`↑`)** from the very top row (Row 1) to jump straight to the bottom hidden row (Row 11).
-4. Watch the character portrait and name preview on the side as you move across the hidden rows, then press **`A` / `B`** (or any attack button) to confirm your pick.
+1. **Goku SSJ9 (Hidden)** — *Row 9, Column 5*
+   - Move your cursor to **Ultimate Goku** (Row 8, Column 5) and press **Down (`↓`)** once — or move to **Goku DB** (Row 1, Column 5) and press **Up (`↑`)** once to wrap directly to it.
+2. **Ultimate Gogeta (Hidden)** — *Row 9, Column 6*
+   - Move your cursor to **Vegeta SSJ4** (Row 8, Column 6) and press **Down (`↓`)** once — or move to **Bardock** (Row 1, Column 6) and press **Up (`↑`)** once.
 
-> **Hidden Roster Highlights:** Includes Dragon Ball Super & movie fighters (Ultra Instinct Goku, Ultra Ego Vegeta, Beast Gohan, Orange Piccolo, Gogeta Blue, Vegito Blue, Golden Frieza, Jiren, Beerus, Goku Black, Merged Zamasu, Hit, Broly SSJ4, Tapion, Turles, Cooler, Janemba, Bojack) plus bonus crossover fighters (Jotaro, Kenshiro, Kenshin, Negan, Constantine, Spawn, Scorpion, Naruto, Guts, CJ, Kamen Rider Decade, Freddy, Jason).
-
+Watch the fighter portrait and name preview on the side to confirm your cursor is on the hidden slot, then press **`A` / `B`** (or any attack button) to select.
 ## Testing Status
 
 This port was tested on real Nintendo Switch hardware before release. Below is the exact scope verified for **v1.4.6**:
@@ -274,14 +273,14 @@ Khi bật **Easy Skill** trong mục `3. SETTINGS`, cả P1 và P2 có thể ra 
 
 ## Hướng dẫn chọn nhân vật ẩn
 
-Nếu bạn dùng bộ dữ liệu mở rộng **96 nhân vật** (lưới chọn `11×11` gồm 8 hàng hiển thị + **3 hàng ẩn bên dưới**):
+Bản gốc **Dragon Ball Z Mugen Edition 2008** sử dụng lưới chọn `9×11` gồm **8 hàng hiển thị** và **1 hàng ẩn (Hàng 9)** nằm ngay dưới cạnh dưới màn hình, chứa **2 nhân vật bí mật**:
 
-1. Tại màn hình **Chọn nhân vật (Character Select)**, di chuyển con trỏ xuống **hàng dưới cùng đang hiển thị (Hàng 8)**.
-2. **Tiếp tục bấm Xuống (`↓`)** — con trỏ sẽ đi xuống dưới khung hình vào **3 hàng nhân vật ẩn (Hàng 9, 10 và 11)**!
-3. **Mẹo đi tắt cực nhanh:** Vì lưới chọn hỗ trợ cuộn vòng (`wrapping = 1`), từ **Hàng 1 trên cùng** bạn chỉ cần bấm **Lên (`↑`)** là nhảy thẳng xuống **Hàng ẩn cuối cùng (Hàng 11)**.
-4. Quan sát ảnh đại diện (portrait) và tên nhân vật hiện ở khung xem trước bên cạnh, sau đó bấm **`A` / `B`** (hoặc nút đánh bất kỳ) để chọn.
+1. **Goku SSJ9 (Ẩn)** — *Hàng 9, Cột 5*
+   - Đưa con trỏ tới **Ultimate Goku** (Hàng 8, Cột 5) rồi bấm **Xuống (`↓`)** 1 lần — hoặc từ **Goku DB** (Hàng 1, Cột 5) bấm **Lên (`↑`)** 1 lần để nhảy vòng thẳng tới ô ẩn.
+2. **Ultimate Gogeta (Ẩn)** — *Hàng 9, Cột 6*
+   - Đưa con trỏ tới **Vegeta SSJ4** (Hàng 8, Cột 6) rồi bấm **Xuống (`↓`)** 1 lần — hoặc từ **Bardock** (Hàng 1, Cột 6) bấm **Lên (`↑`)** 1 lần.
 
-> **Các nhân vật nổi bật ở hàng ẩn:** Dàn Dragon Ball Super & Movie (Goku Bản Năng Vô Cực, Vegeta Bản Ngã Tối Thượng, Beast Gohan, Orange Piccolo, Gogeta Blue, Vegito Blue, Golden Frieza, Jiren, Thần Hủy Diệt Beerus, Goku Black, Merged Zamasu, Hit, Broly SSJ4, Tapion, Turles, Cooler, Janemba, Bojack...) cùng các nhân vật khách mời đặc biệt (Jotaro, Kenshiro, Kenshin, Negan, Constantine, Spawn, Scorpion, Naruto, Guts, CJ, Kamen Rider Decade, Freddy, Jason).
+Quan sát ảnh đại diện và tên nhân vật hiện ở khung xem trước bên cạnh để biết con trỏ đang đứng đúng ô ẩn, rồi bấm **`A` / `B`** (hoặc nút đánh bất kỳ) để chọn.
 
 ## Lỗi đã biết & Cách báo lỗi
 
